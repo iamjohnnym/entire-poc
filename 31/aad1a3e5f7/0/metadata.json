@@ -1,0 +1,40 @@
+{
+  "cli_version": "0.4.4",
+  "checkpoint_id": "31aad1a3e5f7",
+  "session_id": "unknown",
+  "strategy": "manual-commit",
+  "created_at": "2026-02-13T18:38:42.15044Z",
+  "branch": "test-1",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "fixtures/invoices/invoice1.csv",
+    "fixtures/invoices/invoice2.csv",
+    "fixtures/invoices/invoice3.csv",
+    "src/invoice_tool/__init__.py",
+    "src/invoice_tool/__main__.py",
+    "src/invoice_tool/cli.py",
+    "tests/__pycache__/test_cli_compute.cpython-311.pyc",
+    "tests/__pycache__/test_cli_report.cpython-311.pyc",
+    "tests/__pycache__/test_cli_validate.cpython-311.pyc",
+    "tests/test_cli_compute.py",
+    "tests/test_cli_report.py",
+    "tests/test_cli_validate.py"
+  ],
+  "agent": "Claude Code",
+  "token_usage": {
+    "input_tokens": 0,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 0,
+    "output_tokens": 0,
+    "api_call_count": 0
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-02-13T18:38:42.131223Z",
+    "agent_lines": 171,
+    "human_added": 522,
+    "human_modified": 0,
+    "human_removed": 0,
+    "total_committed": 693,
+    "agent_percentage": 24.675324675324674
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "cli_version": "0.4.4",
+  "checkpoint_id": "31aad1a3e5f7",
+  "strategy": "manual-commit",
+  "branch": "test-1",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "fixtures/invoices/invoice1.csv",
+    "fixtures/invoices/invoice2.csv",
+    "fixtures/invoices/invoice3.csv",
+    "src/invoice_tool/__init__.py",
+    "src/invoice_tool/__main__.py",
+    "src/invoice_tool/cli.py",
+    "tests/__pycache__/test_cli_compute.cpython-311.pyc",
+    "tests/__pycache__/test_cli_report.cpython-311.pyc",
+    "tests/__pycache__/test_cli_validate.cpython-311.pyc",
+    "tests/test_cli_compute.py",
+    "tests/test_cli_report.py",
+    "tests/test_cli_validate.py"
+  ],
+  "sessions": [
+    {
+      "metadata": "/31/aad1a3e5f7/0/metadata.json",
+      "transcript": "/31/aad1a3e5f7/0/full.jsonl",
+      "context": "",
+      "content_hash": "/31/aad1a3e5f7/0/content_hash.txt",
+      "prompt": ""
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 0,
+    "cache_creation_tokens": 0,
+    "cache_read_tokens": 0,
+    "output_tokens": 0,
+    "api_call_count": 0
+  }
+}
