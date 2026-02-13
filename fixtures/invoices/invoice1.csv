@@ -1,0 +1,4 @@
+sku,description,qty,unit_price,discount_pct,tax_pct
+A,First item,1,50.00,10,8
+B,Second item,1,55.00,0,8
+C,Third item,1,55.00,5.78,6.21

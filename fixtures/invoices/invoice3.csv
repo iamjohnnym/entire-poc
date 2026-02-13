@@ -1,0 +1,4 @@
+sku,description,qty,unit_price,discount_pct,tax_pct
+E,Premium service,1,150.00,0,6.666666666666667
+D,Accessory,1,10.00,0,15
+D,Special part,1,16.01,0,27.98
